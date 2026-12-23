@@ -1,11 +1,19 @@
-import"./App.css"
+import "./App.css";
+//import
 
-function Tital(){
-  return <h1>I am a Gotion</h1>;
+function Description() {
+  return <h3>I am a Description!</h3>;
 }
 
 function App() {
-  return  < Tital/>;
+  return (
+    <div>
+      <Title />
+      <Description />
+      <Title />
+      <Description />
+    </div>
+  );
+}
 
-} 
-export default App
+export default App;
