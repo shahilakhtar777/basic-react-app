@@ -1,17 +1,14 @@
 import "./App.css";
 import Title from "./Title.jsx";
 
-function Description() {
-  return <h3>I am a Description!</h3>;
-}
+
 
 function App() {
   return (
-    <div>
+    <div class="mainbox">
       <Title />
-      <Description />
       <Title />
-      <Description />
+      
     </div>
   );
 }
