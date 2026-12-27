@@ -1,18 +1,9 @@
 import "./App.css";
 import Title from "./Title.jsx";
-
-
+import ProductTab from "./ProductTab.jsx"
 
 function App() {
-  return (
-    <div class="mainbox">
-      <Title />
-      <Title />
-      <Title />
-      <Title />
-      
-    </div> 
-  );
+  return <ProductTab/>
 }
 
 export default App;

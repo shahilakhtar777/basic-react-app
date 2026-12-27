@@ -1,9 +1,11 @@
 function Title() {
-  return ( <div>
-  <h1>I am a NASA!</h1>
-   <h3>I am a Description!</h3>
+  return ( 
+  <div>
+    <p>2*3 = {2 * 3}</p>
+    <p>Hi,{name.toUpperCase()}</p>
    </div>
   );
 }
 
 export default Title;
+ 
