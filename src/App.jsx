@@ -8,8 +8,10 @@ function App() {
     <div class="mainbox">
       <Title />
       <Title />
+      <Title />
+      <Title />
       
-    </div>
+    </div> 
   );
 }
 
