@@ -3,9 +3,9 @@ import Product from "./Product.jsx";
 function ProductTab(){
     return(
         <>
-          <Product/>
-            <Product/>
-             <Product/>
+          <Product title="phone" price= "34,000"/>
+            <Product title= "laptop" price= "98,000"/>
+             <Product title="pen" price= "20"/>
         </>
     );
 }

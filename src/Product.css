@@ -2,5 +2,10 @@
     border: 1px solid white;
     border-radius: 24px;
     margin-bottom: 10px;
-    padding: 30px 0px 0px;
+    padding: 3px 60px 90;
+    height: 150px;
+    width: 150px;
+    text-align: center;
+    margin-left: 25rem;
+    margin-top: 2rem;
 }
